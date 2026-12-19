@@ -1,49 +1,67 @@
 # COUNTDOWN — État du projet
 
-> **Statut :** provisoire  
+> **Statut :** état opérationnel — mise à jour approuvée par le propriétaire  
 > **Date de mise à jour :** 2026-12-19  
-> **Auteur de la proposition :** assistance IA  
-> **Validé par :** en attente
+> **Auteur de la mise à jour :** assistance IA, sur autorisation du propriétaire  
+> **Validation :** propriétaire du projet
 
 ## Situation
 
 - Dépôt GitHub : `sieni7/countdown`
 - Branche principale : `main`
-- Phase : mise en place du socle de gouvernance.
+- Phase : réconciliation et stabilisation du socle de gouvernance.
 - Sprint en cours : aucun sprint officiellement lancé.
 - Application : non initialisée dans ce dépôt.
 
-## Orientations de travail — non encore enregistrées comme décisions validées
+## État des documents de gouvernance
 
-Les éléments ci-dessous sont des orientations provisoires, et non des décisions applicables tant qu'elles n'ont pas reçu un identifiant et une validation humaine dans le registre `project/decisions/`.
+| Document | Statut connu | Situation |
+|---|---|---|
+| `README.md` | publié | Point d'entrée documentaire, aligné sur les statuts connus. |
+| `docs/PROJECT_REFERENCE.md` | proposé | Référence de gouvernance en attente de validation explicite. |
+| `project/agents/BUILDER_CONTRACT.md` | validé, version 1.0 | Contrat procédural applicable ; protections techniques non garanties sans contrôle vérifié. |
+| `project/agents/AUDITOR_CONTRACT.md` | validé, version 1.0 | Contrat procédural applicable ; permissions techniques non garanties sans contrôle vérifié. |
+| `project/workflow/WORKFLOWS.md` | proposé, version 0.1 | Réconcilié ; validation finale en attente après réaudit ciblé. |
 
-- Organisation simplifiée autour de `agents`, `workflow`, `decisions` et `sprint`.
-- Les ADR sont conservés dans `project/decisions/` au démarrage, avec un champ de type.
-- L'AUDITOR intervient dans une session indépendante, examine directement les preuves et dispose d'un accès en lecture seule au code.
-- Les décisions et mises à jour de l'état officiel restent soumises à validation humaine.
+La contradiction entre les en-têtes validés des contrats et leurs anciennes clauses finales a été corrigée. Les clauses finales distinguent désormais explicitement l'applicabilité procédurale de la mise en œuvre des protections techniques.
+
+Les workflows distinguent désormais trois décisions humaines séparées :
+1. acceptation et clôture du sprint ;
+2. autorisation de fusion vers la branche principale ;
+3. autorisation de publication ou de mise à disposition.
+
+L'acceptation n'entraîne donc pas automatiquement la fusion, et la fusion n'autorise pas automatiquement la publication.
+
+## Résultat de l'audit des workflows
+
+- Verdict indépendant communiqué : **GO WITH RESERVES**.
+- Réserve principale : contradiction de statut dans les contrats, désormais corrigée.
+- Autres points : suivi des contrôles techniques et distinction entre acceptation, fusion et publication, désormais clarifiés dans les documents concernés.
+- Le rapport indépendant a été produit dans une copie locale et n'a pas été commité dans le dépôt à la date de cette mise à jour.
+- Un réaudit indépendant ciblé des corrections reste à effectuer avant validation finale de `WORKFLOWS.md`.
 
 ## État des contrôles techniques
 
-À la date de cette mise à jour, aucun contrôle technique ne doit être considéré comme vérifié sans preuve consignée.
+Aucun contrôle technique ne doit être considéré comme vérifié sans preuve consignée.
 
 | Contrôle | État |
 |---|---|
-| Protection de la branche principale | non configuré / à vérifier |
+| Protection de la branche principale | non configuré / vérification à consigner |
 | Revue humaine obligatoire des changements normatifs | non configuré / à vérifier |
 | Contrôle CI des chemins réservés | non configuré |
 | Permissions distinctes BUILDER / AUDITOR | non configuré |
 
-Les états seront remplacés par `configuré` ou `vérifié` uniquement après mise en place et, pour le statut vérifié, test documenté.
+Les états seront remplacés par `configuré` ou `vérifié` uniquement après mise en place et, pour le statut vérifié, test documenté. Les règles procédurales des contrats ne constituent pas à elles seules des protections techniques.
 
-## Prochaines actions proposées
+## Prochaines actions
 
-1. Faire valider le socle documentaire.
-2. Rédiger les contrats opérationnels BUILDER et AUDITOR.
-3. Définir les workflows minimaux.
-4. Préparer les gabarits de décision, sprint et rapports.
-5. Définir et mettre en place les contrôles Git/CI compatibles avec les outils utilisés.
-6. Cadrer le Sprint 1 pilote.
+1. Faire réaliser le réaudit indépendant ciblé de `WORKFLOWS.md` et des corrections documentaires.
+2. Examiner le rapport de réaudit et décider explicitement de la validation ou des corrections restantes.
+3. Valider `WORKFLOWS.md` si le résultat est satisfaisant.
+4. Décider séparément du statut de `docs/PROJECT_REFERENCE.md`.
+5. Préparer progressivement les gabarits et les contrôles Git/CI, selon les besoins réels.
+6. Cadrer le Sprint 1 pilote après stabilisation des documents nécessaires.
 
 ## Règle de mise à jour
 
-Un agent peut proposer une mise à jour de ce fichier à la suite d'une décision ou d'une clôture. La mise à jour officielle nécessite une validation humaine et un commit effectué ou explicitement autorisé par l'humain.
+Un agent peut proposer une mise à jour de ce fichier à la suite d'une décision ou d'une clôture. Une mise à jour officielle nécessite une validation humaine et un enregistrement autorisé. Ce fichier reste un résumé opérationnel et ne remplace pas les documents normatifs ni les décisions validées.
