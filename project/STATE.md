@@ -13,14 +13,27 @@
 - Sprint en cours : aucun sprint officiellement lancé.
 - Application : non initialisée dans ce dépôt.
 
-## Décisions et orientations
+## Orientations de travail — non encore enregistrées comme décisions validées
+
+Les éléments ci-dessous sont des orientations provisoires, et non des décisions applicables tant qu'elles n'ont pas reçu un identifiant et une validation humaine dans le registre `project/decisions/`.
 
 - Organisation simplifiée autour de `agents`, `workflow`, `decisions` et `sprint`.
 - Les ADR sont conservés dans `project/decisions/` au démarrage, avec un champ de type.
-- L'AUDITOR doit intervenir dans une session indépendante et en lecture seule sur le code.
+- L'AUDITOR intervient dans une session indépendante, examine directement les preuves et dispose d'un accès en lecture seule au code.
 - Les décisions et mises à jour de l'état officiel restent soumises à validation humaine.
 
-Ces éléments sont des orientations de travail ; leur statut doit être confirmé dans le registre des décisions.
+## État des contrôles techniques
+
+À la date de cette mise à jour, aucun contrôle technique ne doit être considéré comme vérifié sans preuve consignée.
+
+| Contrôle | État |
+|---|---|
+| Protection de la branche principale | non configuré / à vérifier |
+| Revue humaine obligatoire des changements normatifs | non configuré / à vérifier |
+| Contrôle CI des chemins réservés | non configuré |
+| Permissions distinctes BUILDER / AUDITOR | non configuré |
+
+Les états seront remplacés par `configuré` ou `vérifié` uniquement après mise en place et, pour le statut vérifié, test documenté.
 
 ## Prochaines actions proposées
 
