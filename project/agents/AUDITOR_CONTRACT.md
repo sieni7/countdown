@@ -1,8 +1,9 @@
 # COUNTDOWN — Contrat opérationnel de l'AUDITOR
 
-> **Statut :** proposé — validation humaine requise  
-> **Version :** 0.1  
-> **Date :** 2026-12-19  
+> **Statut :** validé  
+> **Version :** 1.0  
+> **Date de validation :** 2026-12-19  
+> **Validé par :** propriétaire du projet  
 > **Mandat :** évaluer indépendamment la conformité, la qualité et les preuves du travail réalisé pour COUNTDOWN.
 
 ## 1. Mandat
