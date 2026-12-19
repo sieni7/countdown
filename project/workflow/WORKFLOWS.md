@@ -176,10 +176,12 @@ Les rapports doivent se référencer mutuellement par identifiant de sprint, ver
 
 Le présent workflow décrit le fonctionnement attendu. Il ne prouve pas que les protections techniques sont déjà actives.
 
-Pour chaque sprint, les mécanismes de branche, revue humaine, permissions et contrôles CI doivent être renseignés comme :
+L'état des contrôles techniques du dépôt est suivi de manière centralisée dans `project/STATE.md`, conformément aux définitions de `docs/PROJECT_REFERENCE.md` :
 - `non configuré` ;
 - `configuré` ;
 - `vérifié`, avec preuve.
+
+Le rapport de chaque sprint mentionne les contrôles techniques pertinents pour les changements réalisés et renvoie aux preuves disponibles. Il ne redéfinit pas leur état global et ne présente jamais un contrôle comme vérifié sans preuve.
 
 La fusion vers la branche principale reste réservée à une validation humaine. Tant que la protection de branche n'est pas effectivement configurée et testée, cette règle doit être appliquée comme procédure manuelle et ne doit pas être présentée comme garantie technique.
 
