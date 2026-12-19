@@ -7,7 +7,7 @@ export function calculateRemainingSeconds(targetTimestamp, nowTimestamp) {
   if (!Number.isFinite(targetTimestamp) || !Number.isFinite(nowTimestamp)) {
     throw new TypeError("Les timestamps doivent être des nombres finis.");
   }
-  return Math.trunc((targetTimestamp - nowTimestamp) / 1000);
+  return Math.max(0, Math.trunc((targetTimestamp - nowTimestamp) / 1000));
 }
 
 export function splitDuration(totalSeconds) {

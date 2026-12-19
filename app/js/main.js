@@ -61,7 +61,10 @@ function tick() {
   const remaining = calculateRemainingSeconds(COUNTDOWN_CONFIG.targetTimestamp, Date.now());
   const parts = splitDuration(remaining);
   render(formatDuration(parts));
+  return remaining > 0;
 }
 
 tick();
-window.setInterval(tick, COUNTDOWN_CONFIG.refreshIntervalMs);
+const timerId = window.setInterval(() => {
+  if (!tick()) window.clearInterval(timerId);
+}, COUNTDOWN_CONFIG.refreshIntervalMs);
