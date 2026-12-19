@@ -1,8 +1,9 @@
 # COUNTDOWN — Contrat opérationnel du BUILDER
 
-> **Statut :** proposé — validation humaine requise  
-> **Version :** 0.1  
-> **Date :** 2026-12-19  
+> **Statut :** validé  
+> **Version :** 1.0  
+> **Date de validation :** 2026-12-19  
+> **Validé par :** propriétaire du projet  
 > **Mandat :** concevoir, réaliser et documenter les évolutions autorisées de COUNTDOWN.
 
 ## 1. Mandat
