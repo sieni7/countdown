@@ -13,7 +13,7 @@ Avant toute intervention, chaque intervenant consulte, dans cet ordre :
 5. [Workflows opérationnels](project/workflow/WORKFLOWS.md) : processus et transitions.
 6. Le cadrage du sprint concerné dans `project/sprint/`.
 
-Les contrats et workflows sont des éléments de l'organisation cible ; tant qu'ils ne sont pas publiés et validés, ils ne doivent pas être considérés comme disponibles.
+Les contrats du BUILDER et de l'AUDITOR sont validés et définissent leurs mandats procéduraux. Les workflows restent proposés tant qu'ils n'ont pas reçu une validation humaine explicite. Les limites techniques décrites dans les contrats ne sont pas garanties par GitHub ou l'environnement d'exécution tant que les contrôles correspondants ne sont pas configurés et vérifiés.
 
 ## Organisation
 
@@ -49,4 +49,4 @@ Ne jamais présenter un contrôle comme actif ou vérifié sans preuve.
 
 ## Statut
 
-Ce dépôt démarre avec un socle de gouvernance minimal. Les contrats des agents, workflows, gabarits et contrôles techniques seront ajoutés progressivement et validés explicitement. Les règles proposées ne doivent pas être présentées comme approuvées tant que leur validation n'est pas consignée.
+Ce dépôt dispose d'un socle de gouvernance en cours de stabilisation. Les contrats du BUILDER et de l'AUDITOR sont validés. Les workflows, la référence du projet, les gabarits et les contrôles techniques conservent chacun leur statut propre ; une proposition ne devient applicable qu'après validation humaine explicite. La validation d'une règle procédurale ne prouve pas que son contrôle technique est actif.
