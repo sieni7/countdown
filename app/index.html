@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Compte à rebours jusqu'au 1er janvier 2027 à minuit à Abidjan.">
+  <title>COUNTDOWN — 1er janvier 2027</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/countdown.js"></script>
+</head>
+<body>
+  <main class="countdown" aria-labelledby="page-title">
+    <p class="eyebrow">PROCHAIN RENDEZ-VOUS</p>
+    <h1 id="page-title">2027</h1>
+    <p class="subtitle">Le compte à rebours a commencé</p>
+
+    <section class="display" aria-label="Temps restant" aria-live="off">
+      <div class="time-row" id="countdown" role="timer" aria-label="Calcul du temps restant">
+        <span class="loading">Chargement…</span>
+      </div>
+      <div class="unit-row" aria-hidden="true">
+        <span>JOURS</span><span>HEURES</span><span>MINUTES</span><span>SECONDES</span>
+      </div>
+    </section>
+
+    <p class="timezone">MINUIT — HEURE D’ABIDJAN (UTC+0)</p>
+  </main>
+</body>
+</html>
