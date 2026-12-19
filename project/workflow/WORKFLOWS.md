@@ -151,10 +151,13 @@ Un réaudit n'efface jamais le rapport initial. L'historique des constats, corre
 5. Si une décision modifie une exigence, le document normatif concerné est mis à jour par l'humain ou après autorisation écrite explicite, avant la clôture documentaire du sprint.
 6. Le BUILDER peut proposer une mise à jour de `project/STATE.md`, mais ne la rend pas officielle.
 7. Le propriétaire valide et enregistre la mise à jour de STATE ainsi que les rapports finaux.
-8. Le sprint est déclaré clôturé uniquement après cette validation humaine explicite.
+8. Le sprint est déclaré accepté et clôturé sur le plan du projet uniquement après la décision explicite du propriétaire et la validation de la mise à jour documentaire prévue ci-dessus.
+9. **Fusion Git :** après l'acceptation du sprint, le propriétaire décide séparément d'autoriser ou non la fusion des changements concernés vers la branche principale. L'acceptation du sprint n'effectue pas automatiquement la fusion. La fusion vers `main` reste une action sous autorité humaine ; si une protection technique existe, son état doit être vérifié conformément à la section 8.
+10. **Publication :** après la fusion, le propriétaire décide séparément d'autoriser ou non la publication ou la mise à disposition du livrable. Une fusion ne vaut pas autorisation de publication. Si aucune publication n'est prévue pour le sprint, cette étape est notée « sans objet ».
+11. Les trois événements — acceptation du sprint, fusion Git et publication — sont consignés séparément avec leur date, leur périmètre et la référence du commit ou de la version concernée, le cas échéant.
 
-### Sortie / porte de contrôle
-La clôture est une décision du propriétaire. Un rapport de sprint terminé ou un verdict favorable de l'AUDITOR ne suffit pas à lui seul.
+### Sortie / portes de contrôle
+La décision d'acceptation, l'autorisation de fusion et l'autorisation de publication sont trois décisions distinctes du propriétaire. Aucun rapport de sprint, verdict d'audit ou événement Git ne vaut automatiquement décision pour l'étape suivante.
 
 ## 7. Traçabilité minimale
 
