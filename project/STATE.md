@@ -21,7 +21,7 @@
 | `docs/PROJECT_REFERENCE.md` | proposé | Référence de gouvernance en attente de validation explicite. |
 | `project/agents/BUILDER_CONTRACT.md` | validé, version 1.0 | Contrat procédural applicable ; protections techniques non garanties sans contrôle vérifié. |
 | `project/agents/AUDITOR_CONTRACT.md` | validé, version 1.0 | Contrat procédural applicable ; permissions techniques non garanties sans contrôle vérifié. |
-| `project/workflow/WORKFLOWS.md` | proposé, version 0.1 | Réconcilié ; validation finale en attente après réaudit ciblé. |
+| `project/workflow/WORKFLOWS.md` | proposé, version 0.1 | Réconcilié ; peut être soumis à la validation finale du propriétaire, avec la réserve résiduelle sur le suivi des contrôles. |
 
 La contradiction entre les en-têtes validés des contrats et leurs anciennes clauses finales a été corrigée. Les clauses finales distinguent désormais explicitement l'applicabilité procédurale de la mise en œuvre des protections techniques.
 
@@ -32,35 +32,41 @@ Les workflows distinguent désormais trois décisions humaines séparées :
 
 L'acceptation n'entraîne donc pas automatiquement la fusion, et la fusion n'autorise pas automatiquement la publication.
 
-## Résultat de l'audit des workflows
+## Résultat du réaudit indépendant
 
-- Verdict indépendant communiqué : **GO WITH RESERVES**.
-- Réserve principale : contradiction de statut dans les contrats, désormais corrigée.
-- Autres points : suivi des contrôles techniques et distinction entre acceptation, fusion et publication, désormais clarifiés dans les documents concernés.
-- Le rapport indépendant a été produit dans une copie locale et n'a pas été commité dans le dépôt à la date de cette mise à jour.
-- Un réaudit indépendant ciblé des corrections reste à effectuer avant validation finale de `WORKFLOWS.md`.
+- Verdict recommandé : **GO WITH RESERVES**.
+- Les réserves initiales sur le statut des contrats et la séparation entre acceptation, fusion et publication sont levées.
+- La réserve sur le suivi des contrôles techniques est partiellement levée : la précédente présentation mélangeait le statut du contrôle et l'action restant à effectuer.
+- La vérification GitHub confirme que la branche `main` n'est pas protégée. Aucune protection non vérifiée n'est présentée comme active.
+- Le rapport détaillé `REAUDIT_WORKFLOWS.md` a été créé dans une copie locale ; il n'a pas été poussé dans le dépôt.
+- Aucun document audité n'a été modifié par le réaudit.
+- `WORKFLOWS.md` peut être soumis à la validation finale du propriétaire, la réserve résiduelle étant signalée.
 
 ## État des contrôles techniques
 
-Aucun contrôle technique ne doit être considéré comme vérifié sans preuve consignée.
+Aucun contrôle technique ne doit être considéré comme configuré ou vérifié sans preuve consignée.
 
-| Contrôle | État |
-|---|---|
-| Protection de la branche principale | non configuré / vérification à consigner |
-| Revue humaine obligatoire des changements normatifs | non configuré / à vérifier |
-| Contrôle CI des chemins réservés | non configuré |
-| Permissions distinctes BUILDER / AUDITOR | non configuré |
+| Contrôle | Statut | Action restante |
+|---|---|---|
+| Protection de la branche principale | non configuré | Configurer la protection, puis vérifier et consigner le résultat. |
+| Revue humaine obligatoire des changements normatifs | non configuré | Définir et mettre en place le mécanisme de contrôle ; en vérifier ensuite l'application. |
+| Contrôle CI des chemins réservés | non configuré | Mettre en place le contrôle CI, puis tester et consigner son comportement. |
+| Permissions distinctes BUILDER / AUDITOR | non configuré | Définir et configurer les permissions ; vérifier effectivement leur séparation. |
 
-Les états seront remplacés par `configuré` ou `vérifié` uniquement après mise en place et, pour le statut vérifié, test documenté. Les règles procédurales des contrats ne constituent pas à elles seules des protections techniques.
+**Taxonomie des statuts :**
+- `non configuré` : le contrôle n'est pas mis en place ;
+- `configuré` : le contrôle est mis en place, mais son fonctionnement n'a pas encore été vérifié par un test documenté ;
+- `vérifié` : le fonctionnement du contrôle a été testé et la preuve est consignée.
+
+Les actions restantes sont suivies séparément du statut. Elles ne constituent pas des statuts supplémentaires. Les règles procédurales des contrats ne constituent pas à elles seules des protections techniques.
 
 ## Prochaines actions
 
-1. Faire réaliser le réaudit indépendant ciblé de `WORKFLOWS.md` et des corrections documentaires.
-2. Examiner le rapport de réaudit et décider explicitement de la validation ou des corrections restantes.
-3. Valider `WORKFLOWS.md` si le résultat est satisfaisant.
-4. Décider séparément du statut de `docs/PROJECT_REFERENCE.md`.
-5. Préparer progressivement les gabarits et les contrôles Git/CI, selon les besoins réels.
-6. Cadrer le Sprint 1 pilote après stabilisation des documents nécessaires.
+1. Soumettre `project/workflow/WORKFLOWS.md` à la validation finale du propriétaire, en signalant la réserve résiduelle sur les contrôles techniques.
+2. Enregistrer explicitement la décision du propriétaire et mettre à jour les statuts documentaires en conséquence.
+3. Décider séparément du statut de `docs/PROJECT_REFERENCE.md`.
+4. Préparer progressivement les gabarits et les contrôles Git/CI, selon les besoins réels.
+5. Cadrer le Sprint 1 pilote après stabilisation des documents nécessaires.
 
 ## Règle de mise à jour
 
