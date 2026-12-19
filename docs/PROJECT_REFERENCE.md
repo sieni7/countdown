@@ -15,13 +15,15 @@ Ce document initial fixe uniquement les règles de gouvernance documentaire. Il 
 
 Pour déterminer les exigences applicables, respecter l'ordre suivant :
 
-1. Décisions explicitement validées par l'humain.
-2. Le présent document de référence.
+1. Décisions explicitement validées par l'humain : elles constituent l'arbitrage faisant autorité.
+2. Le présent document de référence : il expose les règles et exigences consolidées actuellement applicables.
 3. Spécifications fonctionnelles et techniques validées.
 4. Cadrage et critères d'acceptation du sprint validé.
 5. Code de l'application, qui constitue une preuve de l'implémentation et non une source normative.
 
 Les rapports d'audit et de sprint constatent des faits et des résultats ; ils ne modifient pas, à eux seuls, les exigences.
+
+Lorsqu'une décision validée modifie une exigence, elle fait autorité immédiatement comme arbitrage humain. Le document normatif concerné doit ensuite être mis à jour pour intégrer cette exigence. En cas de divergence persistante entre la décision et le document non encore actualisé, la décision validée prévaut ; l'agent signale la divergence et ne mène pas d'action qui dépendrait d'une interprétation incertaine. L'historique de décision conserve la trace de l'arbitrage, tandis que les documents normatifs consolidés constituent le support opérationnel de l'exigence.
 
 ## 3. Gestion des contradictions
 
@@ -54,8 +56,20 @@ Une autorisation ponctuelle précise au minimum : identifiant, agent, tâche, re
 
 `project/STATE.md` est un résumé opérationnel, pas une source normative. Un agent peut proposer sa mise à jour. La version officielle est validée et enregistrée par l'humain.
 
-## 7. Contrôle et évolution
+## 7. Indépendance de l'audit
+
+L'AUDITOR intervient dans une session distincte de celle du BUILDER. Il reçoit les sources normatives, le périmètre d'audit et les éléments nécessaires à ses vérifications. Il établit ses constats à partir des artefacts et preuves qu'il examine directement.
+
+Les explications, déclarations de conformité ou résumés fournis par le BUILDER sont des éléments de contexte, jamais des preuves suffisantes à eux seuls. L'AUDITOR doit vérifier les affirmations importantes de manière indépendante. Il dispose d'un accès en lecture aux éléments nécessaires et ne possède aucun droit d'écriture sur `app/`. Ses rapports sont déposés dans `report/audit_report/`.
+
+## 8. Contrôle et évolution
 
 Les règles déclaratives doivent être complétées par des workflows et, lorsque possible, des contrôles techniques : permissions d'accès, protection de branche, revue obligatoire et contrôles CI.
 
-Toute évolution de cette référence suit une proposition documentée et une validation humaine explicite.
+Chaque contrôle technique est décrit avec un état explicite :
+
+- `non configuré` : le contrôle n'est pas mis en place ;
+- `configuré` : le contrôle est paramétré, mais son fonctionnement n'a pas encore été testé ;
+- `vérifié` : le contrôle a été testé et une preuve de son fonctionnement est conservée.
+
+Une configuration ne doit jamais être présentée comme vérifiée sans preuve. Toute évolution de cette référence suit une proposition documentée et une validation humaine explicite.
