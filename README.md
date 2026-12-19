@@ -13,6 +13,8 @@ Avant toute intervention, chaque intervenant consulte, dans cet ordre :
 5. Le workflow correspondant dans `project/workflow/`.
 6. Le cadrage du sprint concerné dans `project/sprint/`.
 
+Les contrats et workflows sont des éléments de l'organisation cible ; tant qu'ils ne sont pas publiés et validés, ils ne doivent pas être considérés comme disponibles.
+
 ## Organisation
 
 - `project/agents/` : contrats opérationnels des agents.
@@ -32,8 +34,18 @@ Avant toute intervention, chaque intervenant consulte, dans cet ordre :
 - En cas de contradiction documentaire, l'agent suspend l'action concernée, signale le conflit et demande un arbitrage humain.
 - Une décision validée qui modifie une exigence doit être intégrée dans le document normatif concerné avant la clôture du sprint.
 - Les autorisations exceptionnelles sont écrites, datées, limitées à une tâche et consignées.
-- L'AUDITOR travaille dans une session indépendante et ne modifie jamais le code.
+- L'AUDITOR travaille dans une session indépendante, établit ses constats à partir des preuves et ne modifie jamais le code.
 - Aucun agent ne s'attribue de droits supplémentaires par interprétation.
+
+## État des contrôles
+
+Les règles déclaratives ne prouvent pas qu'une protection technique est active. Chaque contrôle technique doit être qualifié explicitement comme :
+
+- `non configuré` : absent ou non mis en place ;
+- `configuré` : paramétré, mais pas encore vérifié ;
+- `vérifié` : son fonctionnement a été testé et une preuve est disponible.
+
+Ne jamais présenter un contrôle comme actif ou vérifié sans preuve.
 
 ## Statut
 
