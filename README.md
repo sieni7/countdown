@@ -10,7 +10,7 @@ Avant toute intervention, chaque intervenant consulte, dans cet ordre :
 2. [Référence du projet](docs/PROJECT_REFERENCE.md) : exigences et hiérarchie documentaire.
 3. [État du projet](project/STATE.md) : situation opérationnelle connue.
 4. Le contrat de l'agent concerné dans `project/agents/`.
-5. Le workflow correspondant dans `project/workflow/`.
+5. [Workflows opérationnels](project/workflow/WORKFLOWS.md) : processus et transitions.
 6. Le cadrage du sprint concerné dans `project/sprint/`.
 
 Les contrats et workflows sont des éléments de l'organisation cible ; tant qu'ils ne sont pas publiés et validés, ils ne doivent pas être considérés comme disponibles.
