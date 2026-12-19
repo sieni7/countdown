@@ -103,6 +103,10 @@ Une intervention du BUILDER est conforme si :
 - aucune décision humaine n'est usurpée ;
 - le rapport d'exécution permet à un tiers de comprendre et vérifier le travail.
 
-## 9. Statut du contrat
+## 9. Statut et portée du contrat
 
-Ce contrat est une proposition de gouvernance. Il ne devient applicable qu'après validation humaine explicite. Tant que les protections techniques ne sont pas configurées et vérifiées, ces limites constituent des règles déclaratives et ne doivent pas être présentées comme des restrictions techniquement garanties.
+Le présent contrat a été **validé explicitement par le propriétaire du projet** à la date indiquée dans son en-tête. Il constitue donc une règle procédurale applicable aux interventions du BUILDER.
+
+Cette validation établit le mandat, les responsabilités et les limites attendues de l'agent. Elle ne signifie pas que les restrictions correspondantes sont déjà imposées techniquement par GitHub ou par l'environnement d'exécution.
+
+Tant que les protections techniques ne sont pas configurées et vérifiées, le respect de ces limites repose sur la procédure, la supervision et la vérification des changements. Aucune garantie de blocage technique ne doit être revendiquée sans preuve.
