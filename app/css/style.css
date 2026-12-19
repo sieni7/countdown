@@ -85,3 +85,17 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Ajustements de densité pour les écrans étroits et très larges. */
+@media (max-width: 360px) {
+  body { padding: .65rem; }
+  .display { padding: .8rem .35rem; }
+  .time-row { gap: 1px; }
+  .digit { width: clamp(16px, 6.15vw, 22px); height: clamp(32px, 12vw, 44px); }
+  .separator { font-size: 1rem; }
+  .unit-row { font-size: .44rem; }
+}
+@media (min-width: 900px) {
+  .display { padding: 2.8rem 2rem; }
+  .time-row { gap: 10px; }
+}
